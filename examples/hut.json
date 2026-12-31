@@ -1,0 +1,8 @@
+{"name": "hut", "parts": [
+  {"shape": "box", "size": [2, 1.5, 2], "pos": [0, 0.75, 0],
+   "color": "#e8dcc3", "mat": "plaster"},
+  {"shape": "prism", "width": 2.6, "height": 1.1, "depth": 2.6,
+   "pos": [0, 1.5, 0], "color": "#b5533c", "mat": "shingles"},
+  {"shape": "box", "size": [0.55, 1.0, 0.08], "pos": [0, 0.5, 1.02],
+   "color": "#8a5a33", "mat": "wood"}
+]}
