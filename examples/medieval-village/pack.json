@@ -1,0 +1,303 @@
+{
+  "pack": "medieval-village",
+  "palette": "medieval",
+  "generator": "FacetForge 0.3.0",
+  "assets": [
+    {
+      "name": "house",
+      "file": "house.glb",
+      "triangles": 2214,
+      "materials": [
+        "fabric",
+        "foliage",
+        "glow",
+        "metal",
+        "plain",
+        "plaster",
+        "shingles",
+        "stone",
+        "wood"
+      ],
+      "size_m": [
+        4.44,
+        5.49,
+        5.81
+      ]
+    },
+    {
+      "name": "tower",
+      "file": "tower.glb",
+      "triangles": 1442,
+      "materials": [
+        "fabric",
+        "foliage",
+        "glow",
+        "metal",
+        "plain",
+        "shingles",
+        "stone",
+        "wood"
+      ],
+      "size_m": [
+        3.02,
+        7.12,
+        3.15
+      ]
+    },
+    {
+      "name": "windmill",
+      "file": "windmill.glb",
+      "triangles": 1572,
+      "materials": [
+        "fabric",
+        "glow",
+        "metal",
+        "plaster",
+        "shingles",
+        "stone",
+        "wood"
+      ],
+      "size_m": [
+        5.31,
+        7.22,
+        3.28
+      ]
+    },
+    {
+      "name": "well",
+      "file": "well.glb",
+      "triangles": 908,
+      "materials": [
+        "fabric",
+        "foliage",
+        "metal",
+        "plain",
+        "shingles",
+        "stone",
+        "water",
+        "wood"
+      ],
+      "size_m": [
+        2.35,
+        3.52,
+        2.32
+      ]
+    },
+    {
+      "name": "cart",
+      "file": "cart.glb",
+      "triangles": 1342,
+      "materials": [
+        "fabric",
+        "foliage",
+        "glow",
+        "metal",
+        "plain",
+        "wood"
+      ],
+      "size_m": [
+        4.26,
+        1.96,
+        1.89
+      ]
+    },
+    {
+      "name": "lamp",
+      "file": "lamp.glb",
+      "triangles": 510,
+      "materials": [
+        "fabric",
+        "glow",
+        "metal",
+        "plain",
+        "stone"
+      ],
+      "size_m": [
+        1.7,
+        4.06,
+        1.7
+      ]
+    },
+    {
+      "name": "fence",
+      "file": "fence.glb",
+      "triangles": 658,
+      "materials": [
+        "fabric",
+        "foliage",
+        "metal",
+        "plain",
+        "stone",
+        "wood"
+      ],
+      "size_m": [
+        3.54,
+        1.46,
+        0.59
+      ]
+    },
+    {
+      "name": "barrel",
+      "file": "barrel.glb",
+      "triangles": 528,
+      "materials": [
+        "fabric",
+        "metal",
+        "plain",
+        "wood"
+      ],
+      "size_m": [
+        0.98,
+        1.22,
+        0.98
+      ]
+    },
+    {
+      "name": "crate",
+      "file": "crate.glb",
+      "triangles": 396,
+      "materials": [
+        "fabric",
+        "wood"
+      ],
+      "size_m": [
+        1.05,
+        1.05,
+        1.18
+      ]
+    },
+    {
+      "name": "tree",
+      "file": "tree.glb",
+      "triangles": 928,
+      "materials": [
+        "foliage",
+        "plain",
+        "wood"
+      ],
+      "size_m": [
+        3.45,
+        4.54,
+        2.82
+      ]
+    },
+    {
+      "name": "pine",
+      "file": "pine.glb",
+      "triangles": 560,
+      "materials": [
+        "foliage",
+        "wood"
+      ],
+      "size_m": [
+        2.62,
+        5.05,
+        2.59
+      ]
+    },
+    {
+      "name": "rock",
+      "file": "rock.glb",
+      "triangles": 446,
+      "materials": [
+        "foliage",
+        "stone"
+      ],
+      "size_m": [
+        3.0,
+        1.47,
+        2.09
+      ]
+    },
+    {
+      "name": "bridge",
+      "file": "bridge.glb",
+      "triangles": 1428,
+      "materials": [
+        "glow",
+        "metal",
+        "stone",
+        "wood"
+      ],
+      "size_m": [
+        8.05,
+        2.66,
+        2.4
+      ]
+    },
+    {
+      "name": "market-stall",
+      "file": "market-stall.glb",
+      "triangles": 1968,
+      "materials": [
+        "fabric",
+        "foliage",
+        "glass",
+        "glow",
+        "metal",
+        "plain",
+        "plaster",
+        "wood"
+      ],
+      "size_m": [
+        4.24,
+        3.36,
+        2.16
+      ]
+    },
+    {
+      "name": "forge",
+      "file": "forge.glb",
+      "triangles": 1048,
+      "materials": [
+        "flame",
+        "metal",
+        "plain",
+        "shingles",
+        "stone",
+        "water",
+        "wood"
+      ],
+      "size_m": [
+        3.71,
+        4.75,
+        2.7
+      ]
+    },
+    {
+      "name": "signpost",
+      "file": "signpost.glb",
+      "triangles": 446,
+      "materials": [
+        "fabric",
+        "foliage",
+        "glow",
+        "metal",
+        "plain",
+        "stone",
+        "wood"
+      ],
+      "size_m": [
+        2.57,
+        2.95,
+        1.69
+      ]
+    },
+    {
+      "name": "hay-bale",
+      "file": "hay-bale.glb",
+      "triangles": 828,
+      "materials": [
+        "fabric",
+        "metal",
+        "straw",
+        "wood"
+      ],
+      "size_m": [
+        1.95,
+        2.0,
+        1.24
+      ]
+    }
+  ]
+}
